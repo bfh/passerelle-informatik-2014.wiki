@@ -1,13 +1,13 @@
 # Educational blocks
 ## #1 HTML5 / CSS
-* Overview
+* [[Overview|block1-overview]]
 * Individual Learn Guides
 
 ## #2 Web Foundations
 * Overview
 * Individual Learn Guides
 
-## #3 Clientside Programming
+## #3 Client Side Programming
 * Overview
 * Individual Learn Guides
 
@@ -15,6 +15,6 @@
 * Overview
 * Individual Learn Guides
 
-## #5 Serverside Programming
+## #5 Server Side Programming
 * Overview
 * Individual Learn Guides
