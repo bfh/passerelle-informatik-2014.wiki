@@ -9,7 +9,7 @@ Overview on HTML5 and CSS technologies.
 * http://de.selfhtml.org/ (German)
 
 ## Tags
-<img>, <a>, <table>, <div>, <ul>, <br>, <p>, <b>, <i>
+``<img>, <a>, <table>, <div>, <ul>, <br>, <p>, <b>, <i>
 
 ## Debugging and Inspection
 * https://addons.mozilla.org/en-US/firefox/addon/firebug/
