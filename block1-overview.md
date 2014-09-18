@@ -3,8 +3,7 @@
 * http://www.w3.org/People/Raggett/book4/ch02.html
 
 # HTML5
-Overview on HTML5 and CSS technologies. Use of browser inbuilt developer tools.
-
+Overview on HTML5 and CSS technologies.
 ## Basics
 * http://www.w3schools.com/html/
 * http://de.selfhtml.org/ (German)
