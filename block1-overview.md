@@ -8,6 +8,10 @@ Overview on HTML5 and CSS technologies.
 * http://www.w3schools.com/html/
 * http://de.selfhtml.org/ (German)
 
+## Debugging and Inspection
+* https://addons.mozilla.org/en-US/firefox/addon/firebug/
+* https://developer.chrome.com/devtools
+
 ## Online Webmaker
 * https://webmaker.org/
 * http://www.codecademy.com/courses/html-one-o-one/0/1
