@@ -5,8 +5,13 @@
 # HTML5
 Overview on HTML5 and CSS technologies. Use of browser inbuilt developer tools.
 
+## Basics
 * http://www.w3schools.com/html/
 * http://de.selfhtml.org/ (German)
+
+## Online Webmaker
+* https://webmaker.org/
+* http://www.codecademy.com/courses/html-one-o-one/0/1
 
 # CSS
 ## Basics
