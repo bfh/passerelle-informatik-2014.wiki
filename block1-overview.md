@@ -8,6 +8,9 @@ Overview on HTML5 and CSS technologies.
 * http://www.w3schools.com/html/
 * http://de.selfhtml.org/ (German)
 
+## Tags
+<img>, <a>, <table>, <div>, <ul>, <br>, <p>, <b>, <i>
+
 ## Debugging and Inspection
 * https://addons.mozilla.org/en-US/firefox/addon/firebug/
 * https://developer.chrome.com/devtools
