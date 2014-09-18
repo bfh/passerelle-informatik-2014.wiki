@@ -1,0 +1,1 @@
+DNS System, Nameserver benutzen, HTTP, HTTPS, SSL Zertifikate (Weiterführend: Websockets, Web RTC, Firewalls)
