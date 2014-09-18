@@ -7,6 +7,7 @@ Overview on HTML5 and CSS technologies.
 ## Basics
 * http://www.w3schools.com/html/
 * http://de.selfhtml.org/ (German)
+* https://developer.mozilla.org/en-US/docs/Web/HTML/Element
 
 ## Tags
 `<img>, <a>, <table>, <div>, <ul>, <ol>, <br>, <p> , <b>, <i>, <!-- -->`
