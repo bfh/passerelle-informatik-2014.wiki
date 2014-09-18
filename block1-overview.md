@@ -1,3 +1,7 @@
+# History
+* http://info.cern.ch/Proposal.html
+* http://www.w3.org/People/Raggett/book4/ch02.html
+
 # HTML5
 Overview on HTML5 and CSS technologies. Use of browser inbuilt developer tools.
 
