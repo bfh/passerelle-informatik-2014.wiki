@@ -1,0 +1,1 @@
+Übersicht der Systeme: SQL, noSQL; Abfragen und Einfügen von Daten (Weiterführend: Optimierung, Abstraktion)
