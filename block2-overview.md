@@ -1,4 +1,4 @@
-# DNS System - Nameserver usage 
+# DNS System / Nameserver usage 
 Getting a domain pointed to an IP address with a server listening. 
 * http://freedns.afraid.org/
 * http://nic.ch
@@ -10,6 +10,20 @@ What are Root Servers for?
 * [Map](http://www.circleid.com/posts/dns_root_servers_google_maps/)
 
 # HTTP
-RFC's
+What are the basic messages between server and client? Compile a list of important HTTP Status codes.
+* http://www.ntu.edu.sg/home/ehchua/programming/webprogramming/HTTP_Basics.html
+* http://www.rfc-editor.org/search/standards.php
 
-# SSL 
+# SSL
+
+* http://www.startssl.com/
+
+# GIT
+* http://git-scm.com/
+* https://try.github.io/levels/1/challenges/1
+* https://help.github.com/articles/set-up-git
+
+## Cheatsheet
+* http://git-scm.com/docs
+* https://www.atlassian.com/git/tutorials/
+* http://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
