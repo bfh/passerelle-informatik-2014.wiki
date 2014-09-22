@@ -1,1 +1,9 @@
-DNS System, Nameserver benutzen, HTTP, HTTPS, SSL Zertifikate (Weiterführend: Websockets, Web RTC, Firewalls)
+# DNS System - Nameserver usage 
+
+* http://freedns.afraid.org/
+* http://nic.ch
+* http://namecheap.com
+
+# HTTP, HTTPS
+
+# SSL Zertifikate
