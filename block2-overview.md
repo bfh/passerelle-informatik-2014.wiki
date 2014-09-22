@@ -19,6 +19,7 @@ What are the basic messages between server and client? Compile a list of importa
 * http://www.startssl.com/
 
 # GIT
+Distributed Version Control Systems, a first contact.
 * http://git-scm.com/
 * https://try.github.io/levels/1/challenges/1
 * https://help.github.com/articles/set-up-git
