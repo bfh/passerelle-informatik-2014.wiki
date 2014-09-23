@@ -4,6 +4,11 @@
 
 # HTML5
 Overview on HTML5 and CSS technologies.
+
+![HTML5](http://proxy.boxresizer.com/convert?resize=300&source=https://raw.githubusercontent.com/bfh/passerelle-informatik-2014/master/doodles/html/html5.jpeg)
+
+![HTML5 Tags](http://proxy.boxresizer.com/convert?resize=300&source=https://raw.githubusercontent.com/bfh/passerelle-informatik-2014/master/doodles/html/html5_tags.jpeg)
+
 ## Basics
 * http://www.w3schools.com/html/
 * http://de.selfhtml.org/ (German)
