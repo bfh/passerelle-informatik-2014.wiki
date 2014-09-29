@@ -14,3 +14,13 @@
 
 ## JavaScript
 * http://nodejs.org/
+
+
+## Tasks
+- Überblick eines typischen Webserversystems.
+- Wie interagiert PHP mit HTML?
+- Aus PHP eine Datenbankverbindung aufbauen.
+- Ein Datensatz in die Datenbank durch PHP einfügen.
+- Eine Abfrage als Tabelle ausgeben.
+- Mit PHP eine Information verstecken.
+- Die Zeit des Webservers und die Zeit des Browsers ausgeben?
