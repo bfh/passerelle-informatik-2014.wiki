@@ -9,12 +9,12 @@
 
 ## #3 Client Side Programming
 * [[Overview|block3-overview]]
-* [[Individual Learn Guides|block3-lguide]]
 
 ## #4 Databases
 * [[Overview|block4-overview]]
-* [[Individual Learn Guides|block4-lguide]]
 
 ## #5 Server Side Programming
 * [[Overview|block5-overview]]
-* [[Individual Learn Guides|block5-lguide]]
+
+## #6 Webserver Access and Maintenance
+* [[Overview|block6-overview]]
