@@ -7,7 +7,7 @@
 * [[Overview|block2-overview]]
 * [[Individual Learn Guides|block2-lguide]]
 
-## #3 Client Side Programming
+## #3 Client Side Programming
 * [[Overview|block3-overview]]
 
 ## #4 Databases
